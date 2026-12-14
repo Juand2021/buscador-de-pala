@@ -1,0 +1,10 @@
+{
+  "fit_threshold": 65,
+  "fit_target": 90,
+  "cover_letter": "when_requested",
+  "cv_language": "posting",
+  "open_pdf": true,
+  "rebuild_dashboard": true,
+  "dashboard_url": "https://claude.ai/artifact/<tu-tablero>",
+  "device_name": "pc-casa"
+}

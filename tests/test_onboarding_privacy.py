@@ -47,10 +47,14 @@ class TestForkWarningsAtTheDecisionPoint(unittest.TestCase):
             f"{where}'s fork section must point at SETUP.md section 8's private-remote recipe",
         )
 
-    def test_readme_quick_start_warns_next_to_the_fork_command(self):
-        body = section(README.read_text(encoding="utf-8"), "### 1. Fork and clone")
-        self.assertIn("gh repo fork", body, "sanity: the fork command lives in this section")
-        self.assert_warns(body, "README")
+    def test_readme_explains_that_personal_data_stays_out_of_git(self):
+        # Buscador de Pala keeps personal data in the gitignored personal/ folder
+        # instead of tracked files, so its README explains that mechanism rather
+        # than the upstream fork warning.
+        body = section(README.read_text(encoding="utf-8"), "## Tus datos no se suben")
+        self.assertIn("personal/", body)
+        self.assertIn("datos_personales.py", body)
+        self.assertRegex(body, re.compile(r"público|public", re.IGNORECASE))
 
     def test_setup_guide_warns_next_to_the_fork_command(self):
         body = section(SETUP_GUIDE.read_text(encoding="utf-8"), "## 2. Fork and clone")

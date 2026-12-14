@@ -13,6 +13,21 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 **Talk to the user in their language** (Spanish by default in this fork). **Never assume a profile fact:** when something is missing or unclear, ask the user, even if that means many questions, and mark anything unconfirmed as PENDIENTE (never use it in a document).
 
+## First run - what to do when someone says "set this up" / "run it" / "configúralo"
+
+This is **Buscador de Pala**, a Spanish-first fork of [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) for job hunting in Colombia (README.md has the overview). It is a set of Claude Code commands, skills and Python tools - there is no app or server to start. "Running it" means preparing the user's profile and then using the commands.
+
+If this file still shows `[YOUR_NAME]` below, the user has no profile yet. Then, in Spanish and one step at a time:
+
+1. **Private data first.** If a `personal/` folder exists (the user copied it from another computer), run `python3 tools/datos_personales.py aplicar` (Windows: `python`) and skip to step 4.
+2. **Check the tools**, and help install what is missing (never install without asking): `python3 --version` (3.10+), `git --version`, `lualatex --version` (MiKTeX on Windows; on Linux `texlive-luatex texlive-latex-extra fonts-crosextra-carlito`; SETUP.md has the package list), optional `pip install pypdf pyyaml`.
+3. **Run `/setup`** (`.claude/commands/setup.md`). It interviews the user or reads their CV from `documents/`, fills the profile files and the master CVs, and ends with `tools/datos_personales.py guardar` so nothing personal is committed. Ask, never assume.
+4. **Compile one master CV** to check LaTeX works: `cd cv && lualatex -interaction=nonstopmode main_example_es.tex` - it must give 1 page.
+5. **Offer the optional parts**, explained in `docs/tablero-y-gmail.md`: `/tablero` (private dashboard, needs the Claude Artifacts connector), the Gmail connector and the scheduled task that reads employer replies every 2 hours (`docs/tarea-gmail-prompt.md`).
+6. **Show the daily commands**: `/scrape-navegador`, `/postular <link>`, `/outcome`, `/sincronizar`, `/interview` (README.md "Uso diario").
+
+Never commit or push the user's data, and never submit an application for them.
+
 ## Personal data - never commit it
 
 The repository is public and holds no personal data. Everything personal lives in two places that git never uploads:

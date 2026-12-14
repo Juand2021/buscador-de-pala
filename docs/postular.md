@@ -31,6 +31,8 @@ compartidas están en [`pipeline-contract.md`](pipeline-contract.md).
 
 ## Configuración (`pipeline.config.json`, opcional)
 
+Copia `pipeline.config.example.json` como `pipeline.config.json` (git lo ignora) y ajusta lo que quieras.
+
 | Clave | Por defecto | Qué controla |
 |---|---|---|
 | `fit_threshold` | `65` | Por debajo de este puntaje te pregunta si sigue |

@@ -1,8 +1,10 @@
 ---
-framework_version: 1.0.1
+framework_version: 1.0.2
 ---
 
-# Agent Guidelines: AI Job Search
+# Agent Guidelines: Buscador de Pala
+
+Buscador de Pala is a Spanish-first fork of [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) for job hunting in Colombia. **Read [CLAUDE.md](CLAUDE.md) first**: its "First run" section says what to do when a user asks you to set the project up or run it, and its "Personal data" section says how the user's data stays out of git (`personal/` folder, `tools/datos_personales.py`). Talk to the user in Spanish unless they write in another language. The commands live in `.claude/commands/*.md` (for example `postular.md`, `tablero.md`, `setup.md`): an agent without slash commands follows those files as step-by-step instructions when the user names the command.
 
 This workspace is structured to manage job search activities, scraper tools, CVs, cover letters, and interview preparation.
 
