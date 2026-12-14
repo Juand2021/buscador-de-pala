@@ -1,0 +1,64 @@
+%% Hoja de vida maestra (ESPAÑOL, Ingeniera de Software) - EJEMPLO FICTICIO (persona inventada; ningún dato es real)
+%% Template: minimal-word (templates/cv/minimal-word). One page, single column, ATS-safe.
+%% /setup reemplaza este archivo con tus datos reales; tu copia queda en personal/ (gitignored)
+%% y tools/datos_personales.py evita que git la suba. Nunca subas tus datos aquí.
+%% Maestra en español del perfil 2 (software, backend, full stack).
+%% Compile with: lualatex main_example_swe_es.tex (preamble.tex must be in the same folder)
+\input{preamble.tex}
+\ifpdftex\usepackage[T1]{fontenc}\fi % no-op under lualatex (this template needs fontspec)
+\hypersetup{pdftitle={Valentina Ríos Cárdenas - Hoja de vida}, pdflang={es-CO}}
+\begin{document}
+
+\begin{center}
+{\large\bfseries\atsspaces Valentina Ríos Cárdenas}\\[1pt]
+{\small +57 300 000 0000\ \ $|$\ \ valentina.rios@example.com\ \ $|$\ \ \href{https://www.linkedin.com/in/ejemplo}{linkedin.com/in/ejemplo}\ \ $|$\ \ \href{https://github.com/ejemplo}{github.com/ejemplo}}\\
+{\small Bogotá, Colombia}\\[1pt]
+{\small\itshape\textcolor{meta}{Ingeniera de Software\ \ $\cdot$\ \ Ingeniería de Sistemas}}
+\end{center}
+\vspace{-8pt}
+
+\section{Perfil}
+Ingeniera de Software junior enfocada en APIs y soluciones backend, con desarrollo asistido por IA (Claude Code) para multiplicar las buenas prácticas de ingeniería. Integra servicios, bases de datos y agentes de IA en productos internos. Ingeniera de Sistemas con certificaciones en IA y aprendizaje automático, siempre aprendiendo las últimas novedades del campo.
+
+\section{Competencias Clave}
+\skill{Backend y APIs}{APIs REST con Python (FastAPI) y Node.js, integraciones entre sistemas, pruebas automatizadas}
+\skill{Integración de Agentes}{Servidores Model Context Protocol (MCP), automatización de procesos con IA, APIs REST}
+\skill{Agentes de Código con IA}{Claude Code (avanzado), Cursor}
+\skill{Programación}{Python (avanzado), TypeScript, Node.js, SQL}
+\skill{Datos y ML}{PostgreSQL, Pandas, Scikit-learn, aprendizaje supervisado}
+\skill{Nube y Metodologías}{Docker, Git / GitHub, Scrum}
+
+\section{Experiencia Laboral}
+\entry{Compañía Ejemplo S.A.S.}{Bogotá, Colombia (híbrido)}{Ene 2026 -- Dic 2026}{Ingeniera de Software Junior (equipo de IA)}
+\begin{itemize}
+  \item APIs REST en Python y Node.js para un asistente con RAG del área de servicio al cliente.
+  \item Automatizaciones con IA para finanzas y recursos humanos, con acompañamiento a cada equipo en su adopción.
+  \item Desarrollo agéntico con Claude Code: subagentes, prompts estructurados y pruebas automatizadas.
+  \item Conexión de agentes a bases de datos y herramientas internas mediante servidores MCP propios.
+\end{itemize}
+
+\entry{Tienda Ficticia Ltda.}{Bogotá, Colombia}{2024 $\cdot$ 6 meses}{Analista de Datos (práctica)}
+\begin{itemize}
+  \item Tableros de ventas en Python y SQL; limpieza y documentación de los datos del área comercial.
+\end{itemize}
+
+\section{Proyectos}
+\entry{RecetIA -- Recomendador de Recetas}{Proyecto Personal}{2025}{Python $\cdot$ Streamlit $\cdot$ TF-IDF $\cdot$ Pandas}
+\begin{itemize}
+  \item Recomendador conversacional de recetas según los ingredientes disponibles, con respuestas en menos de 2 segundos.
+\end{itemize}
+\entry{ClimaYa -- Predicción de Lluvia}{Proyecto Académico}{2024}{Python $\cdot$ Scikit-learn $\cdot$ Random Forest}
+\begin{itemize}
+  \item Modelo de clasificación con datos abiertos de clima (82\,\% de precisión), presentado en la feria de la universidad.
+\end{itemize}
+
+\section{Educación}
+\entry{Universidad Ejemplo}{Bogotá, Colombia}{2021 -- 2025}{Ingeniería de Sistemas}
+
+\section{Certificaciones}
+\entry{Certificación en IA y Aprendizaje Automático (ejemplo)}{Proveedor Ejemplo}{2025}{}
+
+\section{Idiomas y Reconocimientos}
+Español (nativo)\ \ $\cdot$\ \ Inglés (B2)\ \ $\cdot$\ \ Primer puesto, feria de proyectos de la Universidad Ejemplo (2024)
+
+\end{document}
